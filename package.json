@@ -1,0 +1,19 @@
+{
+  "name": "git-pulse",
+  "version": "1.0.0",
+  "description": "Fast multi-repo git status and health inspector",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "git-pulse": "./bin/git-pulse.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
