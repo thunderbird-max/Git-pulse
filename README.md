@@ -50,6 +50,8 @@ docs       main    clean    synced       2mo ago  github.com/org/docs
 4 repos, 3 clean, 1 dirty, 2 ahead, 1 behind
 ```
 
+Built by [Amogh Bhise](https://amoghbhise.is-a.dev) (Thunderbird).
+
 ## License
 
 MIT
